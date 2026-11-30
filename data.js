@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-11-29 16:23",
+  "updated": "2026-11-30 17:34",
   "items": [
     {
       "name": "硅基流动",
@@ -782,7 +782,7 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-11-29 16:23",
+    "fetchedAt": "2026-11-30 17:34",
     "openrouterFreeModels": [
       {
         "id": "baidu/ernie-5.5-flash-preview:free",
