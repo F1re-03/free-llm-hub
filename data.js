@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-11-30 17:34",
+  "updated": "2026-12-02 01:07",
   "items": [
     {
       "name": "硅基流动",
@@ -782,7 +782,7 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-11-30 17:34",
+    "fetchedAt": "2026-12-02 01:07",
     "openrouterFreeModels": [
       {
         "id": "baidu/ernie-5.5-flash-preview:free",
@@ -861,6 +861,12 @@ const DATA = {
         "name": "Recursive: Flint (free)",
         "context": 262144,
         "provider": "recursive"
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "name": "ScaleDown: Toolcall (free)",
+        "context": 1000000,
+        "provider": "scaledown"
       }
     ]
   }
