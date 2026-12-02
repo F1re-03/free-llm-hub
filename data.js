@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-12-02 01:07",
+  "updated": "2026-12-03 06:30",
   "items": [
     {
       "name": "硅基流动",
@@ -782,7 +782,7 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-12-02 01:07",
+    "fetchedAt": "2026-12-03 06:30",
     "openrouterFreeModels": [
       {
         "id": "baidu/ernie-5.5-flash-preview:free",
@@ -849,12 +849,6 @@ const DATA = {
         "name": "Free Models Router",
         "context": 200000,
         "provider": "openrouter"
-      },
-      {
-        "id": "particle-ai/particle-1:free",
-        "name": "Particle AI: Particle-1 (free)",
-        "context": 1048576,
-        "provider": "particle-ai"
       },
       {
         "id": "recursive/flint-v1.0:free",
