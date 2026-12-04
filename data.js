@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-12-03 06:30",
+  "updated": "2026-12-04 09:50",
   "items": [
     {
       "name": "硅基流动",
@@ -782,7 +782,7 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-12-03 06:30",
+    "fetchedAt": "2026-12-04 09:50",
     "openrouterFreeModels": [
       {
         "id": "baidu/ernie-5.5-flash-preview:free",
@@ -851,8 +851,14 @@ const DATA = {
         "provider": "openrouter"
       },
       {
-        "id": "recursive/flint-v1.0:free",
-        "name": "Recursive: Flint (free)",
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "context": 1048576,
+        "provider": "particle-ai"
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free)",
         "context": 262144,
         "provider": "recursive"
       },
@@ -861,6 +867,12 @@ const DATA = {
         "name": "ScaleDown: Toolcall (free)",
         "context": 1000000,
         "provider": "scaledown"
+      },
+      {
+        "id": "~recursive/flint-latest:free",
+        "name": "Recursive: Flint Latest (free)",
+        "context": 262144,
+        "provider": "~recursive"
       }
     ]
   }
