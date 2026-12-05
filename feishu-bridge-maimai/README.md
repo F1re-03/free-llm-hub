@@ -6,7 +6,7 @@
 
 - 应用建在 Peter 的企业租户「Peter的小窝」里（个人/豆包租户会被飞书策略拦 token，错误码 21001，别在个人租户建）。
 - Peter 已在控制台建好应用「麦麦」：机器人能力、5 个 im 权限、长连接订阅 im.message.receive_v1、版本 1.0.0 已发布。**App ID: cli_ab9ea4d90b381c2e**（归属 正式应用@Peter的小窝，已核对无误）。
-- App Secret 只经 Peter 之手交给你（笔记本 D:\muse-work\feishu-secret-maimai.txt，你 SSH 读一次、用完删除）。不要写进任何文件、聊天或记忆，只喂给桥进程的环境变量。
+- App Secret 只经 Peter 之手交给你（笔记本 D:\muse-work\feishu-secret-maimai.txt，文件两行：第一行 App ID、第二行 App Secret；你 SSH 读一次、用完删除）。不要写进任何文件、聊天或记忆，只喂给桥进程的环境变量。
 
 ## 部署步骤
 
