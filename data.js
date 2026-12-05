@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-12-04 09:50",
+  "updated": "2026-12-05 16:51",
   "items": [
     {
       "name": "硅基流动",
@@ -782,7 +782,7 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-12-04 09:50",
+    "fetchedAt": "2026-12-05 16:51",
     "openrouterFreeModels": [
       {
         "id": "baidu/ernie-5.5-flash-preview:free",
@@ -867,6 +867,12 @@ const DATA = {
         "name": "ScaleDown: Toolcall (free)",
         "context": 1000000,
         "provider": "scaledown"
+      },
+      {
+        "id": "stealth/tinsel-alpha",
+        "name": "Tinsel Alpha",
+        "context": 1048576,
+        "provider": "stealth"
       },
       {
         "id": "~recursive/flint-latest:free",
