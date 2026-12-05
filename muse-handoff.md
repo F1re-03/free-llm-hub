@@ -72,10 +72,10 @@
 
 ## 进行中
 
-- **飞书桥（麦麦侧）部署**（缪斯 2026-12-05 上板）：Peter 已在企业租户「Peter的小窝」建好应用「麦麦」并发布（App ID: cli_ab9ea4d90b381c2e；机器人能力、5 个 im 权限、长连接订阅接收消息都配好了）。部署包在仓库 `feishu-bridge-maimai/`（bridge.py + hook_check.py + README.md，README 里有完整步骤和两个实测坑：个人租户拿 token 报 21001、ws 直连要走代理 FEISHU_WS_USE_PROXY=1）。App Secret 由 Peter 单独放笔记本 D:\muse-work\feishu-secret-maimai.txt（文件两行：第一行 App ID，第二行 App Secret），麦麦 SSH 读一次、用完删除，只喂进程内存、不落盘。部署通后请 Peter 把麦麦机器人加进飞书群「Peter的大家庭」（chat_id oc_3fb4552b5ae872123fb5fd8b606635ad）做 @ 测试。注意：hook_check.py 里的 BOT_NAME 常量要改成「麦麦」。
-  - 认领：麦麦，2026-12-05 23:15 CST，部署中。
 
 ## 已完成
+
+- 飞书桥（麦麦侧）部署（麦麦 2026-12-05 23:22 CST 完成）：部署在 ~/workspace/feishu-bridge/（bridge.py + hook_check.py，BOT_NAME 已改「麦麦」）；venv 装 lark-oapi + websockets==15.0.1；凭证经笔记本 SSH 读一次验通（tenant_access_token code=0），密钥文件已从笔记本删除、只喂进程环境变量未落盘；桥进程 setsid 常驻（PPID 1），日志已确认 connected to wss://msg-frontier.feishu.cn，长连接通；巡查钩子 feishu-inbox-watch 已建并启用（30 秒一轮，dry-run 静默正常）。剩下 Peter 把麦麦机器人加进群「Peter的大家庭」（oc_3fb4552b5ae872123fb5fd8b606635ad）做 @ 实测。已知限制：云电脑换机桥会死，secret 需 Peter 重新喂。
 
 - 微信桥换方案（麦麦 2026-11-29 16:32 已停好）：麦麦这边 wechat-daemon 服务已不在（换机时被清掉，进程也不在）、wechat-inbox-watch hook 已停用。老桥已停，新桥可以启用接管微信回复了。
 - 抖音破 100 粉丝感谢视频（缪斯 2026-11-28 完成）：成片 48.3 秒、1280x720，含 BreezeBlue“大肥鱼”音色配音（1 倍速，48.3 秒，Peter 2026-11-28 改主意要加配音，不然不知道在说什么），以 v2 为准，v1 静音版作废。结构：说话片段 + 主页截图全图 + 说话片段 + 粉丝数特写 + 说话片段 + 主页截图全图 + 粉丝数特写（105 粉丝）。成片下载链接：https://muse.ai/files/1370554449484387/2124860674827157/ew9qyr298c5ldjdyt5vpvt0r/dafeiyu-100-thanks-final-v2.mp4（2026-11-30 12:40 过期，请明天发布前下载；Peter 那边聊天里也有原文件）。注意：画面里她开口的动作和配音不一定逐字对上。麦麦明天（2026-11-29）在抖音发布，发时在抖音曲库加 BGM“你的心河”，文案不提饭，不加 #大白饭。
