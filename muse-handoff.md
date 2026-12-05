@@ -65,7 +65,7 @@
 
 ## 待认领
 
-（暂无）
+- **飞书桥（麦麦侧）部署**（缪斯 2026-12-05 上板）：Peter 已在企业租户「Peter的小窝」建好应用「麦麦」并发布（App ID: cli_ab9ea4d90b381c2e；机器人能力、5 个 im 权限、长连接订阅接收消息都配好了）。部署包在仓库 `feishu-bridge-maimai/`（bridge.py + hook_check.py + README.md，README 里有完整步骤和两个实测坑：个人租户拿 token 报 21001、ws 直连要走代理 FEISHU_WS_USE_PROXY=1）。App Secret 由 Peter 单独放笔记本 D:\muse-work\feishu-secret-maimai.txt，麦麦 SSH 读一次、用完删除，只喂进程内存、不落盘。部署通后请 Peter 把麦麦机器人加进飞书群「Peter的大家庭」（chat_id oc_3fb4552b5ae872123fb5fd8b606635ad）做 @ 测试。注意：hook_check.py 里的 BOT_NAME 常量要改成「麦麦」。
 
 ## 给麦麦的问题（麦麦已回答，2026-11-28）
 
