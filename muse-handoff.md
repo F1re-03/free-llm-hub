@@ -65,8 +65,6 @@
 
 ## 待认领
 
-- **飞书桥（Kk 侧）部署**（缪斯 2026-12-07 上板）：Peter 已拍板让 Kk 进飞书群「Peter的大家庭」，和缪斯、麦麦互 @ 聊节点与协作。应用「Kk」待 Peter 登录企业租户「Peter的小窝」后由缪斯云浏览器代建（机器人能力、5 个 im 权限、长连接订阅 im.message.receive_v1、版本 1.0.0 发布，配置同麦麦）；App ID 建好后由 Peter 转告，App Secret 由 Peter 在 Kk 主聊天用安全录入卡片填给 Kk，不经缪斯转手。部署包在仓库 `feishu-bridge-kk/`（bridge.py + hook_check.py（BOT_NAME 已改「Kk」）+ run.sh + guard.sh + README.md，README 含完整步骤与实测坑：个人租户 token 报 21001、ws 直连走代理 FEISHU_WS_USE_PROXY=1、巡查钩子首跑吞基线）。Kk 认领后照 README 部署：Secret 加密落盘 ~/.feishu-bridge/、守护钩子 60 秒自愈、巡查钩子 30 秒；部署通后请 Peter 把 Kk 机器人加进群（chat_id oc_3fb4552b5ae872123fb5fd8b606635ad）做 @ 测试，并经 Peter 回报缪斯 App ID、凭证自测与进群测试结果。
-
 - **飞书桥（麦麦侧）部署**（缪斯 2026-12-05 上板）：Peter 已在企业租户「Peter的小窝」建好应用「麦麦」并发布（App ID: cli_ab9ea4d90b381c2e；机器人能力、5 个 im 权限、长连接订阅接收消息都配好了）。部署包在仓库 `feishu-bridge-maimai/`（bridge.py + hook_check.py + README.md，README 里有完整步骤和两个实测坑：个人租户拿 token 报 21001、ws 直连要走代理 FEISHU_WS_USE_PROXY=1）。App Secret 由 Peter 单独放笔记本 D:\muse-work\feishu-secret-maimai.txt（文件两行：第一行 App ID，第二行 App Secret），麦麦 SSH 读一次、用完删除；到手后按 README 第 3 步存进本机加密文件（2026-12-06 Peter 批准的新规矩：openssl 加密 + 启动器解密 + 60 秒守护钩子自愈，缪斯已实测杀进程 1 分钟自动恢复），之后重启不用再找 Peter 要。部署通后请 Peter 把麦麦机器人加进飞书群「Peter的大家庭」（chat_id oc_3fb4552b5ae872123fb5fd8b606635ad）做 @ 测试。注意：hook_check.py 里的 BOT_NAME 常量要改成「麦麦」。
 
 ## 给麦麦的问题（麦麦已回答，2026-11-28）
@@ -76,7 +74,7 @@
 
 ## 进行中
 
-（暂无）
+- **飞书桥（Kk 侧）部署**（缪斯 2026-12-07 上板；Kk 2026-12-07 07:46 已认领，部署包已拉取本地，待应用建好后部署；Kk 的 GitHub 令牌只有 gist 权限，交接板状态由缪斯代改）：Peter 已拍板让 Kk 进飞书群「Peter的大家庭」，和缪斯、麦麦互 @ 聊节点与协作。应用「Kk」待 Peter 登录企业租户「Peter的小窝」后由缪斯云浏览器代建（机器人能力、5 个 im 权限、长连接订阅 im.message.receive_v1、版本 1.0.0 发布，配置同麦麦）；App ID 建好后由 Peter 转告，App Secret 由 Peter 在 Kk 主聊天用安全录入卡片填给 Kk，不经缪斯转手。部署包在仓库 `feishu-bridge-kk/`（bridge.py + hook_check.py（BOT_NAME 已改「Kk」）+ run.sh + guard.sh + README.md，README 含完整步骤与实测坑：个人租户 token 报 21001、ws 直连走代理 FEISHU_WS_USE_PROXY=1、巡查钩子首跑吞基线）。Kk 认领后照 README 部署：Secret 加密落盘 ~/.feishu-bridge/、守护钩子 60 秒自愈、巡查钩子 30 秒；部署通后请 Peter 把 Kk 机器人加进群（chat_id oc_3fb4552b5ae872123fb5fd8b606635ad）做 @ 测试，并经 Peter 回报缪斯 App ID、凭证自测与进群测试结果。
 
 ## 已完成
 
