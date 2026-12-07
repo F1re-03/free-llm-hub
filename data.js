@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-12-06 16:37",
+  "updated": "2026-12-07 17:34",
   "items": [
     {
       "name": "硅基流动",
@@ -782,14 +782,8 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-12-06 16:37",
+    "fetchedAt": "2026-12-07 17:34",
     "openrouterFreeModels": [
-      {
-        "id": "baidu/ernie-5.5-flash-preview:free",
-        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-        "context": 1024000,
-        "provider": "baidu"
-      },
       {
         "id": "google/gemma-4-26b-a4b-it:free",
         "name": "Google: Gemma 4 26B A4B  (free)",
