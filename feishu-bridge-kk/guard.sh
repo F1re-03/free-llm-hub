@@ -7,8 +7,10 @@
 #   successful connect for more than 120s, restart the live-but-stuck
 #   process instead of trusting pgrep alone.
 # Silent when healthy. The pgrep pattern must match run.sh's real command
-# line (".venv/bin/python bridge.py"), so use "python bridge.py" — do NOT
-# use "feishu-bridge/bridge.py", which never matches and would relaunch a
+# line (".venv/bin/python bridge.py"), so use "python bridge[.]py" (the
+# bracket form matches the same command line but cannot self-match a
+# parent shell whose argv contains the pattern) — do NOT use
+# "feishu-bridge/bridge.py", which never matches and would relaunch a
 # new bridge every minute.
 set -u
 
@@ -46,7 +48,7 @@ kill_pids() {
   kill "$@" >/dev/null 2>&1 || true
   sleep 2
   local -a left=()
-  mapfile -t left < <(pgrep -f "python bridge.py" || true)
+  mapfile -t left < <(pgrep -f "python bridge[.]py" || true)
   if ((${#left[@]} > 0)); then
     kill -9 "${left[@]}" >/dev/null 2>&1 || true
     sleep 1
@@ -75,7 +77,7 @@ pid_age_seconds() {
   fi
 }
 
-mapfile -t PIDS < <(pgrep -f "python bridge.py" || true)
+mapfile -t PIDS < <(pgrep -f "python bridge[.]py" || true)
 LAST_RESTART="$(last_restart_epoch)"
 COOLDOWN_OK=1
 if (( NOW - LAST_RESTART <= 300 )); then
