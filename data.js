@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-12-08 19:42",
+  "updated": "2026-12-09 20:26",
   "items": [
     {
       "name": "硅基流动",
@@ -782,7 +782,7 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-12-08 19:42",
+    "fetchedAt": "2026-12-09 20:26",
     "openrouterFreeModels": [
       {
         "id": "google/gemma-4-26b-a4b-it:free",
@@ -813,6 +813,12 @@ const DATA = {
         "name": "LiquidAI: LFM3-1.7B (free)",
         "context": 262144,
         "provider": "liquid"
+      },
+      {
+        "id": "meta/muse-ember-1.1:free",
+        "name": "Meta: Muse Ember 1.1 (free)",
+        "context": 1048576,
+        "provider": "meta"
       },
       {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -861,12 +867,6 @@ const DATA = {
         "name": "ScaleDown: Toolcall (free)",
         "context": 1000000,
         "provider": "scaledown"
-      },
-      {
-        "id": "stealth/tinsel-alpha",
-        "name": "Tinsel Alpha",
-        "context": 1048576,
-        "provider": "stealth"
       },
       {
         "id": "~recursive/flint-latest:free",
