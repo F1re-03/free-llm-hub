@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-12-13 22:14",
+  "updated": "2026-12-14 23:22",
   "items": [
     {
       "name": "硅基流动",
@@ -782,7 +782,7 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-12-13 22:14",
+    "fetchedAt": "2026-12-14 23:22",
     "openrouterFreeModels": [
       {
         "id": "google/gemma-4-26b-a4b-it:free",
@@ -863,10 +863,22 @@ const DATA = {
         "provider": "scaledown"
       },
       {
+        "id": "z-ai/glm-5.3:free",
+        "name": "Z.ai: GLM 5.3 (free)",
+        "context": 1048576,
+        "provider": "z-ai"
+      },
+      {
         "id": "~recursive/flint-latest:free",
         "name": "Recursive: Flint Latest (free)",
         "context": 262144,
         "provider": "~recursive"
+      },
+      {
+        "id": "~z-ai/glm-latest:free",
+        "name": "Z.ai: GLM Latest (free)",
+        "context": 1048576,
+        "provider": "~z-ai"
       }
     ]
   }
