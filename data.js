@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-12-16 04:04",
+  "updated": "2026-12-16 20:08",
   "items": [
     {
       "name": "硅基流动",
@@ -782,7 +782,7 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-12-16 04:04",
+    "fetchedAt": "2026-12-16 20:08",
     "openrouterFreeModels": [
       {
         "id": "google/gemma-4-26b-a4b-it:free",
@@ -809,16 +809,16 @@ const DATA = {
         "provider": "google"
       },
       {
+        "id": "google/lyria-4",
+        "name": "Google: Lyria 4",
+        "context": 1048576,
+        "provider": "google"
+      },
+      {
         "id": "liquid/lfm-3-1.7b:free",
         "name": "LiquidAI: LFM3-1.7B (free)",
         "context": 262144,
         "provider": "liquid"
-      },
-      {
-        "id": "meta/muse-ember-1.1:free",
-        "name": "Meta: Muse Ember 1.1 (free)",
-        "context": 1048576,
-        "provider": "meta"
       },
       {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
