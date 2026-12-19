@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-12-18 14:20",
+  "updated": "2026-12-19 13:58",
   "items": [
     {
       "name": "硅基流动",
@@ -782,7 +782,7 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-12-18 14:20",
+    "fetchedAt": "2026-12-19 13:58",
     "openrouterFreeModels": [
       {
         "id": "google/gemma-4-26b-a4b-it:free",
@@ -849,6 +849,12 @@ const DATA = {
         "name": "Free Models Router",
         "context": 200000,
         "provider": "openrouter"
+      },
+      {
+        "id": "prime-intellect/intellect-4:free",
+        "name": "Prime Intellect: INTELLECT-4 (free)",
+        "context": 1048576,
+        "provider": "prime-intellect"
       },
       {
         "id": "recursive/flint-v1.1:free",
