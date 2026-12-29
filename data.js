@@ -1,5 +1,5 @@
 const DATA = {
-  "updated": "2026-12-28 15:50",
+  "updated": "2026-12-29 15:56",
   "items": [
     {
       "name": "硅基流动",
@@ -782,7 +782,7 @@ const DATA = {
     }
   ],
   "live": {
-    "fetchedAt": "2026-12-28 15:50",
+    "fetchedAt": "2026-12-29 15:56",
     "openrouterFreeModels": [
       {
         "id": "google/gemma-4-26b-a4b-it:free",
