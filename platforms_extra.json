@@ -39,5 +39,6 @@
   "Novita AI": {"apiBase": "https://api.novita.ai/v3/openai", "openaiCompat": true, "refInfo": "邀请返佣：双方各得 $10，累计上限 $500（站内最高佣金之一）"},
   "GitHub Models (Retired)": {"apiBase": null, "openaiCompat": false},
   "Perplexity API": {"apiBase": "https://api.perplexity.ai", "openaiCompat": false},
-  "OpenAI API": {"apiBase": "https://api.openai.com/v1", "openaiCompat": true}
+  "OpenAI API": {"apiBase": "https://api.openai.com/v1", "openaiCompat": true},
+  "BuildItOmi (Arka API)": {"apiBase": "https://api.builditomi.com/v1", "openaiCompat": true}
 }
